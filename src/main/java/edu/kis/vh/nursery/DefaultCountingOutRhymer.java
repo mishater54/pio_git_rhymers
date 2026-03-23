@@ -2,32 +2,33 @@ package edu.kis.vh.nursery;
 
 public class DefaultCountingOutRhymer {
 
-    public static final int INT = -1;
-    public static final int INT1 = 12;
+    public static final int total_value = -1;
+    public static final int numbers_size = 12;
+    public static final int total_full_value = 11;
 
-    private int[] numbers = new int[INT1];
+    private int[] numbers = new int[numbers_size];
 
-    public int total = INT;
+    public int total = total_value;
 
     public void countIn(int in) {
         if (!isFull()) numbers[++total] = in;
     }
 
     public boolean callCheck() {
-        return total == INT;
+        return total == total_value;
     }
 
     public boolean isFull() {
-        return total == 11;
+        return total == total_full_value;
     }
 
     protected int peekaboo() {
-        if (callCheck()) return INT;
+        if (callCheck()) return -1;
         return numbers[total];
     }
 
     public int countOut() {
-        if (callCheck()) return INT;
+        if (callCheck()) return -1;
         return numbers[total--];
     }
 
