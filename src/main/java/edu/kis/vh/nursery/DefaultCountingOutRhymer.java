@@ -6,7 +6,7 @@ public class DefaultCountingOutRhymer {
     public static final int numbers_size = 12;
     public static final int total_full_value = 11;
 
-    private int[] numbers = new int[numbers_size];
+    private final int[] numbers = new int[numbers_size];
 
     public int total = total_value;
 
