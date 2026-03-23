@@ -28,4 +28,19 @@ public class DefaultCountingOutRhymer {
         return numbers[total--];
     }
 
+    public void setTotal(int total) {
+        this.total = total;
+    }
+
+    public void setNumbers(int[] numbers) {
+        this.numbers = numbers;
+    }
+
+    public int getTotal() {
+        return total;
+    }
+
+    public int[] getNumbers() {
+        return numbers;
+    }
 }
