@@ -1,5 +1,10 @@
 package edu.kis.vh.nursery;
 
+/**
+ * class that counting out rhymer
+ * has some variables like NUMBER_SIZE etc
+ * countIn/ call check methods
+ */
 public class DefaultCountingOutRhymer {
 
     private static final int NUMBERS_SIZE = 12;
